@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Bankmanagementsystem:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/Bankmanagementsystem_jar2</output-path>
+    <root id="archive" name="Bankmanagementsystem.jar">
+      <element id="module-output" name="Bankmanagementsystem" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/mysql-connector-java-8.0.28.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/jcalendar-1.4/lib/jcalendar-1.4.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
